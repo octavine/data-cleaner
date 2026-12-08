@@ -18,16 +18,16 @@ def main():
 
   # this part reads and extracts data
 
-  with open(file_path, newline="") as file:
-    x = []
-    y = []
 
-    with open(file_path, newline="") as file:
-      rows = csv.reader(file)
-      for row in rows:
-        if row:
-          x.append(float(row[0]))
-          y.append(float(row[1]))
+  x = []
+  y = []
+
+  with open(file_path, newline="") as file:
+    rows = csv.reader(file)
+    for row in rows:
+      if row:
+        x.append(float(row[0]))
+        y.append(float(row[1]))
   cln_dat = clean(x, y, d)
 
   #this part writes the data to a new csv file
